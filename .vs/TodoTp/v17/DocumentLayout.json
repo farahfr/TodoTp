@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\wwwroot\\logs\\journal.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:wwwroot\\logs\\journal.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\views\\todos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:views\\todos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|c:\\users\\dell\\desktop\\todo\\todotp\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97204821-9853-407E-9913-71C556E54376}|TodoTp.csproj|solutionrelative:enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthFilter.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Filters\\AuthFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\AuthFilter.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Filters\\AuthFilter.cs",
+              "RelativeToolTip": "Filters\\AuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:22:40.945Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ThemeFilter.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Filters\\ThemeFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\ThemeFilter.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Filters\\ThemeFilter.cs",
+              "RelativeToolTip": "Filters\\ThemeFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:49:51.818Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogFilter.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Filters\\LogFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\LogFilter.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Filters\\LogFilter.cs",
+              "RelativeToolTip": "Filters\\LogFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:47:54.111Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodosController.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "Controllers\\TodosController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:28:43.84Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:49:29.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:54:13.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T16:55:37.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "journal.txt",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\wwwroot\\logs\\journal.txt",
+              "RelativeDocumentMoniker": "wwwroot\\logs\\journal.txt",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\wwwroot\\logs\\journal.txt",
+              "RelativeToolTip": "wwwroot\\logs\\journal.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-14T19:11:41.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Todos\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todos\\Add.cshtml",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Todos\\Add.cshtml",
+              "RelativeToolTip": "Views\\Todos\\Add.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T19:36:46.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Todos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Todos\\Index.cshtml",
+              "RelativeToolTip": "Views\\Todos\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T19:30:54.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Todos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\Todos\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Todos\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:31:47.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T18:08:53.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TodoAddVM.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\ViewModels\\TodoAddVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TodoAddVM.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\ViewModels\\TodoAddVM.cs",
+              "RelativeToolTip": "ViewModels\\TodoAddVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:12:25.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:52:30.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TodoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Mappers\\TodoMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\TodoMapper.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Mappers\\TodoMapper.cs",
+              "RelativeToolTip": "Mappers\\TodoMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:53:04.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Models\\Todo.cs",
+              "RelativeDocumentMoniker": "Models\\Todo.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Models\\Todo.cs",
+              "RelativeToolTip": "Models\\Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:35:03.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:37:47.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "State.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Enums\\State.cs",
+              "RelativeDocumentMoniker": "Enums\\State.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\todo\\TodoTp\\Enums\\State.cs",
+              "RelativeToolTip": "Enums\\State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:24:34.745Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

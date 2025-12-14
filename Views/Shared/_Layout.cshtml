@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>TodoApp</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        /* Mode clair (par défaut) */
+        body {
+            background-color: white;
+            color: black;
+            padding-top: 20px;
+        }
+
+            /* Mode sombre */
+            body.dark-mode {
+                background-color: #121212;
+                color: white;
+            }
+
+        /* Tables en mode sombre */
+        .dark-mode .table {
+            background-color: #1e1e1e;
+            color: white;
+        }
+
+        .dark-mode .table-bordered th,
+        .dark-mode .table-bordered td {
+            border-color: #444;
+        }
+
+        /* Navbar en mode sombre */
+        .dark-mode .navbar {
+            background-color: #212529 !important;
+        }
+
+        .dark-mode .btn-outline-secondary {
+            border-color: #6c757d;
+            color: #f8f9fa;
+        }
+
+        /* Centrage pour login */
+        .login-container {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+@{
+        
+        var theme = Context.Session.GetString("Theme") ?? "light";
+        var user = Context.Session.GetString("User");
+        var th = ViewBag.Theme ?? Context.Session.GetString("Theme") ?? "light";
+
+}
+
+<body class="@(theme == "dark" ? "dark-mode" : "")">
+
+    <nav class="navbar navbar-expand-sm border-bottom mb-4">
+        <div class="container">
+            <form method="post" action="@(user != null ? "/Todos/SwitchTheme" : "/Auth/SwitchTheme")">
+                <button type="submit" class="btn btn-outline-secondary">
+                    @if (theme == "dark")
+                    {
+                        <text>☀️ Mode Clair</text>
+                    }
+                    else
+                    {
+                        <text>🌙 Mode Sombre</text>
+                    }
+                </button>
+            </form>
+        </div>
+    </nav>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

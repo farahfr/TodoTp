@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoTp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a438f45b87750c3bd4e9aa9f6638f7dadfabaea5")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoTp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoTp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
